@@ -6,7 +6,31 @@
 {{ end }}
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" site.Title .Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Site.Language.Params.description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}{{ end }}">
+{{- /* View-transition opt-in, inline so it applies from the first byte.
+       In style.css it would be missing if anything computes styles before
+       the stylesheet arrives, and the browser would then cancel the
+       incoming transition ("opt-in disabled"). The rest of the transition
+       styling lives in style.css. */}}
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 <link rel="stylesheet" href="{{ relURL "style.css" }}">
+{{- /* Prerender same-site pages on hover (or pointerdown on touch), so the
+       next page and its images are ready when the view transition runs.
+       Browsers without Speculation Rules ignore this block. */}}
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": "/*.pdf" } },
+        { "not": { "selector_matches": "[target=_blank]" } },
+        { "not": { "selector_matches": "a[href='#']" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
 {{- partial "favicon.html" . -}}
 {{ with .OutputFormats.Get "RSS" }}
   {{ printf `

@@ -1,10 +1,51 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction `ltr` }}">
+{{- /* On work pages, the prev/next targets ride on <html> so the pagereveal
+       script below can tell which way the visitor travelled. Left and right
+       match the ← and → links in work-pagination.html. */}}
+<html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction `ltr` }}"
+  {{- if and .IsPage (eq .Section "work") }}
+    {{- with .NextInSection }} data-vt-left="{{ .RelPermalink }}"{{ end }}
+    {{- with .PrevInSection }} data-vt-right="{{ .RelPermalink }}"{{ end }}
+  {{- end }}>
 <head>
   <script>
     (function() {
-      var stored = localStorage.getItem('theme');
-      if (stored) { document.documentElement.setAttribute('data-theme', stored); }
+      var root = document.documentElement;
+
+      function applyStoredTheme() {
+        var stored = localStorage.getItem('theme');
+        if (stored) { root.setAttribute('data-theme', stored); }
+      }
+      applyStoredTheme();
+
+      // A page prerendered on hover can wait a while before it is shown:
+      // pick up a theme toggled in the meantime.
+      if (document.prerendering) {
+        document.addEventListener('prerenderingchange', applyStoredTheme, { once: true });
+      }
+
+      // Work prev/next: tag the view transition with the direction of travel
+      // (styled in style.css). Must be registered before first render, so it
+      // lives in <head>. The back button reverses the direction by itself.
+      window.addEventListener('pagereveal', function(e) {
+        if (!e.viewTransition || !e.viewTransition.types) return;
+        var left = root.dataset.vtLeft;
+        var right = root.dataset.vtRight;
+        if (!left && !right) return;
+
+        var activation = window.navigation && navigation.activation;
+        var from = activation && activation.from ? activation.from.url : document.referrer;
+        if (!from) return;
+
+        function path(url) { return new URL(url, location.href).pathname; }
+        var fromPath = path(from);
+
+        if (right && fromPath === path(right)) {
+          e.viewTransition.types.add('slide-from-left');
+        } else if (left && fromPath === path(left)) {
+          e.viewTransition.types.add('slide-from-right');
+        }
+      });
     })();
   </script>
   {{ partial "head.html" . }}
@@ -21,17 +62,19 @@
   </footer>
   <script>
     (function() {
+      var root = document.documentElement;
       var button = document.querySelector("[data-theme-toggle]");
-      var stored = localStorage.getItem("theme");
       var systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
       function getTheme() {
+        var stored = localStorage.getItem("theme");
         if (stored) return stored;
         return systemDark.matches ? "dark" : "light";
       }
 
       function applyTheme(theme) {
-        document.documentElement.setAttribute("data-theme", theme);
+        root.setAttribute("data-theme", theme);
         button.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
         button.textContent = theme === "dark" ? "🌞" : "🌚";
       }
@@ -39,10 +82,38 @@
       var current = getTheme();
       applyTheme(current);
 
+      if (document.prerendering) {
+        document.addEventListener("prerenderingchange", function() {
+          current = getTheme();
+          applyTheme(current);
+        }, { once: true });
+      }
+
       button.addEventListener("click", function() {
-        current = current === "dark" ? "light" : "dark";
-        localStorage.setItem("theme", current);
-        applyTheme(current);
+        var next = current === "dark" ? "light" : "dark";
+        current = next;
+        localStorage.setItem("theme", next);
+
+        if (!document.startViewTransition || reduceMotion.matches) {
+          applyTheme(next);
+          return;
+        }
+
+        // The new theme spreads out in a circle from the button, wide enough
+        // to reach the farthest corner of the viewport.
+        var rect = button.getBoundingClientRect();
+        var x = rect.left + rect.width / 2;
+        var y = rect.top + rect.height / 2;
+        var r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+        root.style.setProperty("--vt-x", x + "px");
+        root.style.setProperty("--vt-y", y + "px");
+        root.style.setProperty("--vt-r", r + "px");
+        root.classList.add("theme-transition");
+
+        var transition = document.startViewTransition(function() { applyTheme(next); });
+        transition.finished.finally(function() {
+          root.classList.remove("theme-transition");
+        });
       });
     })();
   </script>
