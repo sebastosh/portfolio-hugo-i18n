@@ -2,6 +2,10 @@
 
 {{ partial "work-pagination.html" . }}
 
+{{- /* Same view-transition names as this item's card (work-card.html), so
+       the card image and title morph into the hero below. */}}
+{{- $key := partial "vt-key.html" . }}
+
 <div class="page">
   <div class="page-card">
 
@@ -12,10 +16,10 @@
         {{ with .Page.Resources.GetMatch .Params.image }}
           {{ if eq .MediaType.SubType "svg" }}
             {{/* SVG is not a processable image resource: serve it as-is. */}}
-            <img src="{{ .RelPermalink }}" alt="{{ $alt }}" class="work-image" width="960" height="600">
+            <img src="{{ .RelPermalink }}" alt="{{ $alt }}" class="work-image" width="960" height="600"{{ with $key }} style="view-transition-name: {{ . }}-img"{{ end }}>
           {{ else }}
             {{ $img := .Resize "800x webp" }}
-            <img src="{{ $img.RelPermalink }}" alt="{{ $alt }}" class="work-image" width="{{ $img.Width }}" height="{{ $img.Height }}">
+            <img src="{{ $img.RelPermalink }}" alt="{{ $alt }}" class="work-image" width="{{ $img.Width }}" height="{{ $img.Height }}"{{ with $key }} style="view-transition-name: {{ . }}-img"{{ end }}>
           {{ end }}
         {{ end }}
         {{ partial "image-credit.html" . }}
@@ -25,7 +29,7 @@
     <div class="page-meta">
 
       <div class="page-headline">
-        <h1 class="page-title">{{ .Title }}</h1>
+        <h1 class="page-title"{{ with $key }} style="view-transition-name: {{ . }}-title"{{ end }}>{{ .Title }}</h1>
         {{ with .Params.organization }}
         <p class="page-meta-org">{{ . }}</p>
         {{ end }}

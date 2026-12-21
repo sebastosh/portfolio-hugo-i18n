@@ -6,9 +6,13 @@ Renders one work item as a grid card.
 @example: {{ partial "work-card.html" . }}
 */}}
 
+{{- /* The image and title share view-transition names with the work page
+       (layouts/page.html), so they morph into its hero on navigation. */}}
+{{- $key := partial "vt-key.html" . }}
+
 <div class="content-card">
   <a href="{{ .RelPermalink }}">
-    <h2 class="grid-card-title">{{ .LinkTitle }}</h2>
+    <h2 class="grid-card-title"{{ with $key }} style="view-transition-name: {{ . }}-title"{{ end }}>{{ .LinkTitle }}</h2>
     {{ with .Params.position }}
     <p class="grid-card-meta">{{ . }}</p>
     {{ end }}
@@ -16,10 +20,10 @@ Renders one work item as a grid card.
       {{ with .Resources.GetMatch .Params.image }}
         {{ if eq .MediaType.SubType "svg" }}
           {{/* SVG is not a processable image resource: serve it as-is. */}}
-          <img src="{{ .RelPermalink }}" alt="" loading="lazy" width="960" height="600">
+          <img src="{{ .RelPermalink }}" alt="" loading="lazy" width="960" height="600"{{ with $key }} style="view-transition-name: {{ . }}-img"{{ end }}>
         {{ else }}
           {{ $thumb := .Resize "600x webp" }}
-          <img src="{{ $thumb.RelPermalink }}" alt="" loading="lazy" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}">
+          <img src="{{ $thumb.RelPermalink }}" alt="" loading="lazy" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}"{{ with $key }} style="view-transition-name: {{ . }}-img"{{ end }}>
         {{ end }}
       {{ end }}
     {{ end }}

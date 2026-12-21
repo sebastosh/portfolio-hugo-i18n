@@ -1041,6 +1041,118 @@ footer p {
 }
 
 /* ============================================================
+   VIEW TRANSITIONS
+   Cross-document: every same-origin link animates between pages.
+   The opt-in (@view-transition) is inline in _partials/head.html,
+   inside prefers-reduced-motion: no-preference, so browsers
+   without support and anyone who prefers reduced motion get a
+   plain page load.
+   ============================================================ */
+
+/* Chrome that is on both pages holds still while content changes. */
+body > header    { view-transition-name: site-header; }
+.work-header h1  { view-transition-name: section-title; }
+.practice-filter { view-transition-name: practice-filter; }
+
+/* Work card ↔ work page. Each item's image and title get a unique
+   name inline (layouts/_partials/vt-key.html); these classes let one
+   rule time them all. */
+.content-card img,
+.work-image {
+    view-transition-class: work work-img;
+}
+
+.grid-card-title,
+.page-headline .page-title {
+    view-transition-class: work work-title;
+    /* Snapshot hugs the text, so the h2 → h1 morph scales the words
+       rather than an empty full-width box. */
+    width: fit-content;
+}
+
+::view-transition-group(*) {
+    animation-duration: 340ms;
+    animation-timing-function: var(--ease-out);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation-duration: 200ms;
+}
+
+/* A card with no partner on the other page (the ones not clicked)
+   fades out fast, so the clicked one reads as the subject. */
+::view-transition-old(.work):only-child,
+::view-transition-new(.work):only-child {
+    animation-duration: 150ms;
+}
+
+/* Cards crop to 16:10, the work page shows the natural ratio: fill the
+   morphing box instead of stretching either snapshot. */
+::view-transition-old(.work-img),
+::view-transition-new(.work-img) {
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Prev/next between work pages slides with the direction of travel.
+   The type is set by the pagereveal script in layouts/baseof.html. */
+@keyframes vt-out-left  { to   { opacity: 0; translate: -3rem 0; } }
+@keyframes vt-out-right { to   { opacity: 0; translate:  3rem 0; } }
+@keyframes vt-in-left   { from { opacity: 0; translate: -3rem 0; } }
+@keyframes vt-in-right  { from { opacity: 0; translate:  3rem 0; } }
+
+html:active-view-transition-type(slide-from-right)::view-transition-old(root),
+html:active-view-transition-type(slide-from-right)::view-transition-old(.work):only-child {
+    animation: 280ms var(--ease-out) both vt-out-left;
+}
+
+html:active-view-transition-type(slide-from-right)::view-transition-new(root),
+html:active-view-transition-type(slide-from-right)::view-transition-new(.work):only-child {
+    animation: 280ms var(--ease-out) both vt-in-right;
+}
+
+html:active-view-transition-type(slide-from-left)::view-transition-old(root),
+html:active-view-transition-type(slide-from-left)::view-transition-old(.work):only-child {
+    animation: 280ms var(--ease-out) both vt-out-right;
+}
+
+html:active-view-transition-type(slide-from-left)::view-transition-new(root),
+html:active-view-transition-type(slide-from-left)::view-transition-new(.work):only-child {
+    animation: 280ms var(--ease-out) both vt-in-left;
+}
+
+/* Theme toggle: the new theme spreads out in a circle from the button.
+   The class is set by the toggle script for the length of the transition.
+   Names are dropped so the page reveals as one piece, and colour
+   transitions are paused so the snapshot shows the finished theme. */
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+    transition: none !important;
+}
+
+html.theme-transition * {
+    view-transition-name: none !important;
+}
+
+html.theme-transition::view-transition-old(root),
+html.theme-transition::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+
+html.theme-transition::view-transition-new(root) {
+    animation: vt-theme-reveal 500ms var(--ease-out);
+}
+
+@keyframes vt-theme-reveal {
+    from { clip-path: circle(0 at var(--vt-x, 50%) var(--vt-y, 0)); }
+    to   { clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 50%) var(--vt-y, 0)); }
+}
+
+/* ============================================================
    RESPONSIVE
    ============================================================ */
 @media (max-width: 768px) {
