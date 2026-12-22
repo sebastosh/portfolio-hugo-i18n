@@ -1,6 +1,6 @@
 +++
 title = 'tllester.info'
-position = 'Desarollador Web'
+position = 'Desarrollador Web'
 location = 'Ciudad de México, México'
 image = 'tllester-info.png'
 date = 2025-10-01T00:00:00-06:00
@@ -11,16 +11,11 @@ practices = ['professional']
 career = true
 +++
 
-[Todd Lanier Lester](https://tllester.info) es un artista que, durante más de dos décadas, ha lanzado una serie de tres obras participativas centradas en los derechos humanos, situadas entre el medio visual y la metodología escénica.
+[Todd Lanier Lester](https://tllester.info) es un artista que en más de dos décadas ha iniciado tres obras participativas sobre derechos humanos, entre las artes visuales y la performance.
 
-Este proyecto consiste en migrar una docena de sitios web de WordPress a un espacio digital moderno y consolidado utilizando Hugo como generador de sitios estáticos y Tina CMS para la gestión de contenido, a la vez que se implementan las compilaciones de código en Cloudflare Workers mediante una canalización de CI/CD con Github.
+Este proyecto pasó una docena de sus sitios de WordPress a un solo sitio en Hugo, con Tina CMS para editar el contenido. Se publica en Cloudflare Workers desde GitHub.
 
-Responsabilidades principales:
-
-- Migración de sitios web de WordPress: Desarrollar herramientas y scripts para automatizar el proceso de migración de WordPress a Hugo. Esto incluye la importación de entradas, páginas, categorías, etiquetas, campos personalizados, archivos multimedia y otros datos relevantes.
-
-- Gestión de contenidos con Tina CMS: Integrar Tina CMS en el sitio web, permitiendo a los usuarios gestionar el contenido a través de una interfaz intuitiva. Garantizar la correcta integración de Tina CMS con la estructura existente del sitio.
-
-- Generación de sitios estáticos: Utilizar Hugo para generar HTML estático a partir del contenido migrado, asegurando que el sitio web esté optimizado para el rendimiento y el SEO.
-
-- Despliegue en Cloudflare Workers: Configurar una canalización de CI/CD para automatizar el proceso de despliegue. Esto implica compilar el sitio estático con Hugo y desplegarlo en Cloudflare Workers, asegurando que el sitio sea accesible a través de [tllester.info](https://tllester.info).
+- Adaptación del tema de Hugo con Go, HTML, CSS y una pizca de Javascript clásico.
+- Herramientas y scripts para migrar entradas, páginas, categorías, etiquetas, campos personalizados y archivos multimedia de WordPress a Hugo.
+- Configuración de Tina CMS para poder editar el contenido sin tocar código.
+- Configuración del pipeline de CI/CD que compila el sitio con Hugo y lo publica en Cloudflare Workers.

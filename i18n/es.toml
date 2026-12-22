@@ -1,5 +1,5 @@
 copyright = '©'
-more = 'Ver Todas las Obras'
+more = 'Ver todas las obras'
 home = 'Inicio'
 visit = 'Visitar'
 repo = 'Repositorio'
@@ -25,7 +25,7 @@ other = "Acerca de"
 other = "Obras"
 
 [tags]
-other = "Tags"
+other = "Etiquetas"
 
 [main-nav]
 other = "Navegación principal"
@@ -67,7 +67,7 @@ other = "Formación"
 other = "Idiomas"
 
 [service]
-other = "Servicio al campo"
+other = "Contribuciones al sector"
 
 [theme]
 other = "Tema"

@@ -4,8 +4,8 @@ type = 'about'
 resume = '/about/Sebastien-Sanz-de-Santamaria-cv-es.pdf'
 image = "sebastien-portrait.jpg"
 imagecaption = "Foto de Kristofer Johnson, Festival Lumen 2011, Staten Island"
-description = 'Gerente de producto, ingeniero y productor cultural. Veinticinco años construyendo aquello sobre lo que funcionan las organizaciones de arte, educación y cultura: primero los programas, después el software.'
-lead = 'Construyo productos digitales para organizaciones que hacen cultura, y llevo veinticinco años en ambos lados de esa frase.'
+description = 'Gerente de producto, diseñador, ingeniero y productor cultural. Veinticinco años trabajando para organizaciones de arte, educación y cultura, primero en operaciones y programas, después en software y tecnología.'
+lead = 'Desarrollo y gestiono productos digitales para organizaciones culturales.'
 
 [[stats]]
 value = '25'
@@ -17,18 +17,18 @@ label = 'Artistas apoyados en programas de residencia'
 
 [[stats]]
 value = '300k'
-label = 'Solicitudes al año en el portal que dirigí'
+label = 'Solicitudes al año en el portal de los Scholastic Awards'
 
 [[stats]]
 value = '3'
-label = 'Idiomas de trabajo, en tres continentes'
+label = 'Idiomas de trabajo'
 
 [[practice]]
 name = 'Producto'
-items = ['Propietario Técnico de Producto', 'Gestión de Producto', 'Gestión de Backlog', 'Entrega Ágil', 'Descubrimiento con Stakeholders', 'Requisitos e Historias de Usuario']
+items = ['Propietario Técnico de Producto', 'Gestión de Producto', 'Gestión de Backlog', 'Entrega Ágil', 'Sesiones con Stakeholders', 'Requisitos e Historias de Usuario']
 
 [[practice]]
-name = 'Construcción'
+name = 'Desarrollo'
 items = ['Ingeniería Full Stack', 'Diseño UI/UX e Impreso', 'Análisis de Datos', 'DevOps y CI/CD', 'Migración de Sistemas']
 
 [[practice]]
@@ -99,12 +99,12 @@ years = '2009–2015'
 ref = 'work/residency-unlimited'
 +++
 
-Empecé en Montpellier, en la escuela de bellas artes. Antes de terminar la licenciatura ya tenía un encargo de arte público a lo largo del tranvía de la ciudad, un Grand Prix del concurso LVMH y la costumbre de encargarme del lado técnico de los proyectos de otros: música en vivo, instalaciones sonoras, los primeros sitios web.
+Estudié en la escuela de bellas artes de Montpellier. Antes de terminar la licenciatura ya tenía un encargo de arte público para el tranvía de la ciudad, un Grand Prix del concurso LVMH y la costumbre de encargarme de la parte técnica de los proyectos de otros: música en vivo, instalaciones sonoras, los primeros sitios web.
 
-Nueva York se llevó los siguientes veinte años. Fui director técnico en [Flux Factory]({{< relref "work/flux-factory" >}}), luego dirigí el programa internacional de residencias en [Location One]({{< relref "work/location-one" >}}), y después cofundé [Residency Unlimited]({{< relref "work/residency-unlimited" >}}), donde dirigí operaciones durante ocho años: 450 artistas, 250 programas públicos, medio millón de dólares de ingreso anual y todos los sitios web del camino. En las organizaciones culturales sin fines de lucro uno aprende que el sistema, el presupuesto y la persona que lo usa son el mismo problema.
+Pasé los siguientes veinte años en Nueva York. Fui director técnico en [Flux Factory]({{< relref "work/flux-factory" >}}), dirigí el programa internacional de residencias en [Location One]({{< relref "work/location-one" >}}) y cofundé [Residency Unlimited]({{< relref "work/residency-unlimited" >}}), donde fui director de operaciones durante ocho años. Ahí apoyamos a 450 artistas y produjimos 250 programas públicos, con ingresos de unos 500,000 dólares al año. También hice los sitios web de las tres organizaciones.
 
-En 2019 formalicé la ingeniería en Flatiron School. Después, cinco años como Gerente de Servicios Web e Información en la Alliance for Young Artists & Writers, como propietario de producto del portal de los Scholastic Awards: 300,000 solicitudes, 80,000 premios regionales y 3,000 premios nacionales al año, además de la modernización del sistema con un equipo de proveedores de diseño e ingeniería.
+En 2019 terminé el programa de ingeniería de software de Flatiron School. Después trabajé cinco años como Gerente de Servicios Web e Información en la Alliance for Young Artists & Writers. Fui product owner del portal de los Scholastic Awards, que maneja 300,000 solicitudes, 80,000 premios regionales y 3,000 premios nacionales al año, y dirigí la modernización del sistema de gestión de los premios con un equipo de proveedores de diseño e ingeniería.
 
-Hoy trabajo desde la Ciudad de México en estrategia de producto y desarrollo web, sobre todo migrando organizaciones pequeñas de infraestructuras costosas a alternativas estáticas, de código abierto y con CI/CD. La última bajó el costo de licencias en un noventa por ciento.
+Ahora trabajo desde la Ciudad de México en estrategia de producto y desarrollo web. Sobre todo ayudo a organizaciones pequeñas a pasar de plataformas de hosting caras a sitios estáticos de código abierto con CI/CD. La migración más reciente bajó el costo de licencias en un 90 %.
 
-Lo que no ha cambiado en todo este tiempo: me gusta traducir la complejidad en algo sobre lo que un equipo pueda actuar, y me gusta ser útil a la misión, no solo al ticket.
+Me gusta convertir cosas complicadas en algo con lo que un equipo pueda trabajar, y me importa la misión de las organizaciones con las que trabajo.

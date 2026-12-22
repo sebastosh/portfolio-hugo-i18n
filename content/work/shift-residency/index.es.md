@@ -12,6 +12,6 @@ datePrecision = 'year'
 practices = ['collaboration']
 +++
 
-Miembro del comité asesor de SHIFT, una residencia en EFA Project Space que apoya a administradores culturales que mantienen su propia práctica creativa junto a su trabajo institucional.
+Miembro del comité asesor de SHIFT, una residencia en EFA Project Space para artistas que trabajan en organizaciones culturales como curadores, educadores o administradores.
 
-Fundada en 2010, SHIFT ofrece a artistas que trabajan dentro de organizaciones culturales (curadores, educadores, administradores) un año de estudio en la Elizabeth Foundation for the Arts, apoyo entre pares y mentoría, y una exposición colectiva final en EFA Project Space. El comité asesor actúa como jurado de la residencia y de las convocatorias abiertas del Project Space.
+SHIFT se fundó en 2010. Los residentes tienen un año de estudio en la Elizabeth Foundation for the Arts, apoyo entre colegas y mentoría, y al final una exposición colectiva en EFA Project Space. El comité asesor es el jurado de la residencia y de las convocatorias del Project Space.

@@ -11,14 +11,11 @@ practices = ['professional']
 career = true
 +++
 
-[Todd Lanier Lester](https://tllester.info) is an artist who over two decades has launched a series of three rights-focused, participatory works situated between visual media and performance methodology.
+[Todd Lanier Lester](https://tllester.info) is an artist who over two decades has started three rights-focused, participatory works, somewhere between visual media and performance.
 
-This project consists of migrating a dozen WordPress websites into a modern consolidated digital space using Hugo as a static site generator and Tina CMS for content management, while deploying builds to Cloudflare Workers through a Github CI/CD pipeline.
+This project moved a dozen of his WordPress websites into a single Hugo site, with Tina CMS for editing content. It deploys to Cloudflare Workers from GitHub.
 
-Key Responsibilities:
-
-- Customized Hugo theme design using Go, HTML, CSS, and a smidge of classic Javascript.
-- Migration of WordPress Websites: Develop tools and scripts to automate the migration process from WordPress to Hugo. This includes importing post, page, category, tag, custom fields, media files, and other relevant data.
-- Content Management with Tina CMS: Integrate Tina CMS into the website, allowing users to manage content through a user-friendly interface. Ensure proper integration of Tina CMS with the existing site structure.
-- Static Site Generation: Use Hugo to generate static HTML from the migrated content, ensuring that the website is optimized for performance and SEO.
-- Deployment to Cloudflare Workers: Set up a CI/CD pipeline to automate the deployment process. This involves building the static site using Hugo and deploying it to Cloudflare Workers, ensuring that the site is accessible through [https://tllester.info](https://tllester.info).
+- Customized the Hugo theme with Go, HTML, CSS, and a smidge of classic Javascript.
+- Wrote tools and scripts to migrate posts, pages, categories, tags, custom fields, and media files from WordPress to Hugo.
+- Set up Tina CMS so the content can be edited without touching code.
+- Set up the CI/CD pipeline that builds the site with Hugo and deploys it to Cloudflare Workers.

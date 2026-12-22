@@ -11,11 +11,11 @@ practices = ['professional']
 career = true
 +++
 
-Flux Factory es un colectivo artístico y organización sin fines de lucro de Nueva York que apoya a artistas emergentes mediante residencias, exposiciones y proyectos colaborativos.
+Flux Factory es un colectivo artístico y organización sin fines de lucro de Nueva York que apoya a artistas emergentes con residencias, exposiciones y proyectos colaborativos.
 
-- Actor clave durante un periodo decisivo en el crecimiento del colectivo.
-- Producción de gráficos y diseño de programas públicos para medios digitales e impresos, y documentación de eventos y exposiciones.
+- Parte del equipo durante el crecimiento del colectivo.
+- Diseño gráfico digital e impreso para los programas públicos, y documentación de eventos y exposiciones.
 - Ingeniería de sonido, edición audiovisual y gestión técnica de eventos y exposiciones.
-- Producción de eventos culturales y programación pública, tanto en la sede como en toda el área metropolitana de Nueva York.
-- Construcción y lanzamiento del sitio web de la organización utilizando WordPress como gestor de contenidos.
-- Diseño del logotipo de la organización, aún en uso hoy en día.
+- Producción de eventos culturales y programación pública, en la sede y en otros lugares de Nueva York.
+- Desarrollo y lanzamiento del sitio web de la organización en WordPress.
+- Diseño del logotipo de la organización, que sigue en uso.

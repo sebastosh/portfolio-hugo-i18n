@@ -9,4 +9,4 @@ tags = ["Group Show"]
 practices = ['collaboration']
 +++
 
-Co-participated in the group art show *Surfer Nazis Must Die*.
+Took part in the group art show *Surfer Nazis Must Die*.

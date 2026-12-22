@@ -1,6 +1,6 @@
 +++
 title = 'Tranvía de Montpellier'
-position = 'Comisión de Arte Público'
+position = 'Encargo de Arte Público'
 organization = 'SMTU'
 slug = 'tranvia-de-montpellier'
 location = 'Montpellier, Francia'
@@ -14,4 +14,4 @@ practices = ['project']
 
 Diseño y presentación de un proyecto fotográfico para decorar la parada Hôtel de Ville, en el centro de Montpellier, de la nueva línea de tranvía de la ciudad, inaugurada en junio de 2000.
 
-El proyecto fue elegido entre 40 candidatos durante los estudios del Diplôme National des Arts Plastiques en la École des Beaux-Arts de Montpellier District. Cubierto por la prensa local.
+El proyecto fue elegido entre 40 candidatos mientras yo estudiaba el Diplôme National des Arts Plastiques en la École des Beaux-Arts de Montpellier District. Salió en la prensa local.

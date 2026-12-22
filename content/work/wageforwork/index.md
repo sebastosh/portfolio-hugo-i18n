@@ -12,9 +12,6 @@ practices = ['professional']
 career = true
 +++
 
-- Maintained an app tracking institutional data in a React, Node.js, NoSQL full stack web
-application with KeystoneJS. 
-- Managed system services for Linux-based production
-servers. 
-- Provided solutions for the migration of financial data into a non-relational
-database.
+- Maintained a full stack web app that tracks institutional data, built with React, Node.js, KeystoneJS, and a NoSQL database.
+- Managed system services on Linux production servers.
+- Worked on the migration of financial data to a non-relational database.

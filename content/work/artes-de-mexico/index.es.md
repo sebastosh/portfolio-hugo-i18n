@@ -12,8 +12,8 @@ practices = ['professional']
 career = true
 +++
 
-Artes de México es una editorial de la Ciudad de México. Su revista, relanzada en 1988 por Alberto Ruy Sánchez, publica números bilingües español–inglés, cada uno dedicado a un solo tema del arte, la artesanía y el patrimonio cultural de México.
+Artes de México es una editorial de la Ciudad de México. Su revista, relanzada en 1988 por Alberto Ruy Sánchez, publica números bilingües, en español e inglés, cada uno sobre un solo tema del arte, la artesanía o el patrimonio cultural de México.
 
-- Asistente de producción, investigación y diseño para una publicación cultural bimestral.
+- Asistente de producción, investigación y diseño para una revista cultural bimestral.
 - Apoyo en documentación y fotografía de investigación de campo.
 - Publicación de anuncios y material promocional; escaneo de película e impresos y corrección de pruebas en Adobe Photoshop y QuarkXPress.

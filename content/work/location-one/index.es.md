@@ -10,11 +10,12 @@ practices = ['professional']
 career = true
 +++
 
-Location One fue un espacio artístico sin fines de lucro en el SoHo de Nueva York, que albergaba un programa internacional de estudios para artistas visitantes junto con exposiciones y programación pública.
+Location One fue un espacio de arte sin fines de lucro en SoHo, Nueva York. Tenía un programa internacional de estudios para artistas visitantes, exposiciones y programas públicos.
 
-Los residentes eran propuestos por fundaciones y organizaciones artísticas asociadas que patrocinaban a artistas de sus países de origen, para residencias de cinco o diez meses.
+Fundaciones y organizaciones artísticas asociadas proponían y patrocinaban a artistas de sus países para residencias de cinco o diez meses.
 
-- Ingreso como asistente de programa, montando exposiciones y gestionando charlas de arte y presentaciones musicales; luego ascenso a Coordinador Técnico/Creativo (2004–2006), coordinando la residencia internacional de 10 estudios y brindando apoyo técnico y de software a los artistas residentes.
-- Mantenimiento de un programa internacional de estudios para artistas visitantes, apoyando a más de 50 artistas de más de 15 países.
-- Producción de programación pública y eventos, y montaje de exposiciones.
-- Migración del sitio web principal de la organización a un gestor de contenidos WordPress.
+- Entré como asistente de programa, montando exposiciones y organizando charlas y conciertos.
+- Ascenso a Coordinador Técnico/Creativo (2004–2006), a cargo de coordinar la residencia de 10 estudios y dar apoyo técnico y de software a los artistas.
+- Mantenimiento del programa de estudios, con más de 50 artistas de más de 15 países.
+- Producción de programas públicos y eventos, y montaje de exposiciones.
+- Migración del sitio web principal de la organización a WordPress.

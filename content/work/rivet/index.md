@@ -11,12 +11,10 @@ practices = ['collaboration']
 career = true
 +++
 
-Rivet is a unified search platform designed to help you find and activate opportunities to advance your creative practice.
+Rivet is a search platform for creative and cultural opportunities.
 
-Rivet was founded in 2016 by Katrina Neumann, Sebastien Sanz de Santamaria & Kira Simon-Kennedy; with support from NEW INC, New Museum’s cultural incubator, and Made in NY Media Center by IFP.
+I founded it in 2016 with Katrina Neumann and Kira Simon-Kennedy, with support from NEW INC, the New Museum's cultural incubator, and the Made in NY Media Center by IFP.
 
-Key Responsibilities:
-
-- Creation of a digital marketplace/billboard of creative and cultural opportunities worldwide.
-- Product design and creation of the MVP.
-- Product management and collaboration with engineering in development of a full-stack app in Flask.
+- Created a digital marketplace/billboard of creative and cultural opportunities worldwide.
+- Designed the product and created the MVP.
+- Managed the product and worked with engineering on a full-stack app in Flask.

@@ -13,4 +13,4 @@ practices = ['project']
 
 Exposición de dibujos y fotografías en la tienda de discos Wool Music, en Montpellier: primero para su inauguración y luego en torno a Boréalis 99. Se vendieron varias obras.
 
-Boréalis (1993–1999) fue uno de los primeros grandes festivales legales de música techno en Francia, celebrado en la región de Montpellier.
+Boréalis (1993–1999) fue uno de los primeros grandes festivales legales de música techno en Francia, en la región de Montpellier.

@@ -1,7 +1,7 @@
 +++
 title = "Secret Spaces"
 position = "Site-specific installation, with Flux Factory"
-organization = "Counter Culture — New Museum"
+organization = "Counter Culture, New Museum"
 location = "New York City, USA"
 image = "mission-d2.jpg"
 imagecaption = "Mission sheet from Secret Spaces, Flux Factory’s Counter Culture project"
@@ -13,10 +13,10 @@ tags = ["Installation","Site-Specific","Group Show","Flux Factory"]
 practices = ['collaboration']
 +++
 
-Counter Culture paired six contemporary New York artists with small businesses and organizations around the Bowery, the future home of the New Museum, to explore the commerce and cultural diversity of the surrounding neighborhoods.
+Counter Culture paired six contemporary New York artists with small businesses and organizations around the Bowery, where the New Museum was going to be built. The projects were about the commerce and the mix of cultures in those neighborhoods.
 
-The Flux Factory collective presented *Secret Spaces*, an installation in an area of Bowery Martial Arts (246 Bowery) not usually accessible to customers.
+The Flux Factory collective presented *Secret Spaces*, an installation in a part of Bowery Martial Arts (246 Bowery) that customers don't usually see.
 
-The piece ran as a spy game. Visitors who knew the password became "infiltrators": at a command center hidden inside the martial arts school they chose a mission level (easy, intermediate, difficult, or impossible), received a briefing by telescreen, and set out with a mission pack. Missions ranged from neighborhood errands to gathering intelligence from payphones and composing photographs; the impossible level was never disclosed. Flux Factory's own archive lists the piece as *Secret Places*.
+The piece was a spy game. Visitors who knew the password became "infiltrators". At a command center hidden inside the martial arts school they chose a mission level (easy, intermediate, difficult, or impossible), got a briefing by telescreen, and left with a mission pack. They ran errands in the neighborhood, gathered intelligence from payphones, and composed photographs. The impossible level was never disclosed. Flux Factory's archive lists the piece as *Secret Places*.
 
 Organized by Melanie Cohn, with Raul Vincent Enriquez, Ricardo Miranda Zúñiga, Jean Shin, Julianne Swartz, and Marion Wilson.

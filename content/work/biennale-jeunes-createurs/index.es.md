@@ -15,8 +15,8 @@ tags = ["Web Design","Workshop","Biennial"]
 practices = ['professional']
 +++
 
-Impartición de un taller de diseño web durante la Biennale des Jeunes Créateurs en Sarajevo, bienal de arte contemporáneo que reúne a grandes ciudades del Mediterráneo, en representación del sitio cultural Panoplie.
+Di un taller de diseño web en la Biennale des Jeunes Créateurs en Sarajevo, donde representé al sitio cultural Panoplie. La bienal es una exposición de arte contemporáneo organizada entre grandes ciudades del Mediterráneo.
 
-La décima edición, celebrada en Sarajevo en el verano de 2001 bajo el título *Chaos and Communication*, reunió a más de 700 artistas de 28 países en diseño, música, cine, literatura, artes visuales, gastronomía y artes escénicas. Durante ella se fundó la asociación internacional BJCEM.
+La décima edición fue en Sarajevo en el verano de 2001, con el título *Chaos and Communication*. Participaron más de 700 artistas de 28 países, en diseño, música, cine, literatura, artes visuales, gastronomía y artes escénicas. Ahí se fundó la asociación internacional BJCEM.
 
-Panoplie era una asociación de Montpellier responsable de panoplie.org, una revista en línea de creación contemporánea que combinaba un laboratorio de investigación en creación web con talleres multimedia. Ganó el premio de creación multimedia en Vidéoformes 2003.
+Panoplie era una asociación de Montpellier que publicaba panoplie.org, una revista en línea de arte contemporáneo, y tenía un laboratorio de investigación web y talleres multimedia. Ganó el premio de creación multimedia en Vidéoformes 2003.

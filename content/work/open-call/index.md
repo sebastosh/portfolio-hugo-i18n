@@ -9,7 +9,7 @@ tags = ['ReactJS','Rails API','JWT','AWS S3']
 practices = ['professional']
 +++
 
-A marketplace web app allowing artists to submit works for review and selection by institutions. There are two types of users, artists and organizations. Artists can signup and upload their artworks into portfolios. Organizations can signup and post open calls for artwork submissions. Artists can submit selected portfolio images to an open call for review by the organization. An organization can select a finalist artist for each of their respective open calls.
+A web app where artists submit work to open calls from institutions. There are two types of users, artists and organizations. Artists sign up, upload their artworks into portfolios, and submit images from them to an open call. Organizations sign up, post open calls, review the submissions, and pick a finalist for each call.
 
 Built at [@flatiron-school](https://github.com/flatiron-school) with [@wrfeng](https://github.com/wrfeng).
 
@@ -32,9 +32,9 @@ Back End
 ## Core Features
 
 - Unregistered users can view all active open calls on the front page.
-- A call to action directs users to each of their appropriate signup flows.
-- Artists can upload and add metadata to images of their artwork. They are store in groups called portfolios
-- Organizations can publish a form based open call, - cluding setting a deadline date for the closure of the - en call.
-- Artist can apply once to each available open call.
+- Artists and organizations each have their own signup flow.
+- Artists can upload and add metadata to images of their artwork. They are stored in groups called portfolios.
+- Organizations can publish an open call with a form, including a deadline.
+- Artists can apply once to each open call.
 - Artists submit a selection of pre-uploaded portfolio images.
-- An organization chooses the finalist artist for each of their open calls.
+- Organizations choose the finalist for each of their open calls.

@@ -4,4 +4,4 @@ layout = 'prose'
 description = 'Tu mensaje ha sido enviado.'
 +++
 
-Tu mensaje ha sido enviado. Te responderé lo antes posible.
+Recibí tu mensaje. Te respondo en cuanto pueda.

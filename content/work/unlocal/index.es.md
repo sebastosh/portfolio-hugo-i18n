@@ -11,4 +11,4 @@ tags = ['Translation','French','Immigration','Legal Services']
 practices = ['collaboration']
 +++
 
-Traductor de francés para UnLocal, una organización sin fines de lucro que brinda servicios legales de inmigración y educación comunitaria a comunidades de inmigrantes indocumentados en la Ciudad de Nueva York.
+Traductor de francés para UnLocal, una organización sin fines de lucro que da servicios legales de inmigración y educación comunitaria a inmigrantes indocumentados en Nueva York.
