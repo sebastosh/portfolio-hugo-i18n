@@ -17,9 +17,6 @@ form-required = 'required'
 form-optional = 'optional'
 form-honeypot = "Don't fill this out:"
 
-[language]
-other = "en 🇺🇸"
-
 [work]
 other = "Work"
 
@@ -70,3 +67,15 @@ other = "Languages"
 
 [service]
 other = "Service to the field"
+
+[theme]
+other = "Theme"
+
+[theme-system]
+other = "System"
+
+[theme-light]
+other = "Light"
+
+[theme-dark]
+other = "Dark"
