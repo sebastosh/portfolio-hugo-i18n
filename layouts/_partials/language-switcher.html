@@ -1,0 +1,21 @@
+{{- /* Language switcher: a button showing the current language, opening a small
+       menu of links to this same page in each language. Same native popover
+       and styles as theme-switcher.html. Left out on untranslated pages.
+       Icon: Lucide (ISC licence), lucide.dev */}}
+{{- if .IsTranslated }}
+{{- $current := .Language }}
+<button type="button" class="switcher-button" popovertarget="lang-menu" style="anchor-name: --lang-menu">
+  <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
+  <span aria-hidden="true">{{ upper $current.Name }}</span>
+  <span class="visually-hidden">{{ T "language-switcher" }}: {{ $current.Label }}</span>
+</button>
+<div id="lang-menu" class="switcher-menu" popover style="position-anchor: --lang-menu">
+  {{- range .AllTranslations }}
+  {{- if eq .Language.Name $current.Name }}
+  <span class="switcher-item" lang="{{ .Language.Name }}" aria-current="true">{{ .Language.Label }}</span>
+  {{- else }}
+  <a class="switcher-item" href="{{ .RelPermalink }}" hreflang="{{ .Language.Name }}" lang="{{ .Language.Name }}">{{ .Language.Label }}</a>
+  {{- end }}
+  {{- end }}
+</div>
+{{- end }}

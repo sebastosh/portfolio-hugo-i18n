@@ -49,7 +49,7 @@ disableHugoGeneratorInject = false
 [languages]
   [languages.en]
     locale = 'en-US'
-    label = 'en 🇺🇸'
+    label = 'English'
     direction = 'ltr'
     timeZone = 'America/New_York'
     title = 'Sebastien Sanz de Santamaria'
@@ -62,7 +62,7 @@ disableHugoGeneratorInject = false
         more = 'More'
   [languages.es]
     locale = 'es-MX'
-    label = 'es 🇲🇽'
+    label = 'Español'
     direction = 'ltr'
     timeZone = "America/Mexico_City"
     title = 'Sebastien Sanz de Santamaria'

@@ -18,9 +18,6 @@ form-required = 'obligatorio'
 form-optional = 'opcional'
 form-honeypot = 'No llenes este campo:'
 
-[language]
-other = "es 🇲🇽"
-
 [about]
 other = "Acerca de"
 
@@ -71,3 +68,15 @@ other = "Idiomas"
 
 [service]
 other = "Servicio al campo"
+
+[theme]
+other = "Tema"
+
+[theme-system]
+other = "Sistema"
+
+[theme-light]
+other = "Claro"
+
+[theme-dark]
+other = "Oscuro"
