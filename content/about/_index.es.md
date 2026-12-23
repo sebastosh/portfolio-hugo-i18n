@@ -7,22 +7,6 @@ imagecaption = "Foto de Kristofer Johnson, Festival Lumen 2011, Staten Island"
 description = 'Gerente de producto, diseñador, ingeniero y productor cultural. Veinticinco años trabajando para organizaciones de arte, educación y cultura, primero en operaciones y programas, después en software y tecnología.'
 lead = 'Desarrollo y gestiono productos digitales para organizaciones culturales.'
 
-[[stats]]
-value = '25'
-label = 'Años entre arte, tecnología y cultura'
-
-[[stats]]
-value = '450+'
-label = 'Artistas apoyados en programas de residencia'
-
-[[stats]]
-value = '300k'
-label = 'Solicitudes al año en el portal de los Scholastic Awards'
-
-[[stats]]
-value = '3'
-label = 'Idiomas de trabajo'
-
 [[practice]]
 name = 'Producto'
 items = ['Propietario Técnico de Producto', 'Gestión de Producto', 'Gestión de Backlog', 'Entrega Ágil', 'Sesiones con Stakeholders', 'Requisitos e Historias de Usuario']

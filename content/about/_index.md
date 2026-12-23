@@ -7,22 +7,6 @@ imagecaption = "Photo by Kristofer Johnson, Lumen Festival 2011, Staten Island"
 description = 'Product manager, designer, engineer, and cultural producer. Twenty-five years building for arts, education, and culture organizations, first through operations and programs, then software and technology.'
 lead = 'I build and manage digital products for cultural organizations.'
 
-[[stats]]
-value = '25'
-label = 'Years in arts, tech, and culture'
-
-[[stats]]
-value = '450+'
-label = 'Artists supported through residency programs'
-
-[[stats]]
-value = '300k'
-label = 'Applications a year on the Scholastic Awards portal'
-
-[[stats]]
-value = '3'
-label = 'Working languages'
-
 [[practice]]
 name = 'Product'
 items = ['Technical Product Owner', 'Product Management', 'Backlog Management', 'Agile Delivery', 'Stakeholder Discovery', 'Requirements & User Stories']
