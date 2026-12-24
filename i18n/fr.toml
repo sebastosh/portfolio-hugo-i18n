@@ -1,0 +1,82 @@
+copyright = '©'
+more = 'Voir tous les travaux'
+latest = 'Travaux récents'
+home = 'Accueil'
+visit = 'Visiter'
+# There is no French CV yet: the button opens the English PDF.
+resume = 'CV (en anglais)'
+repo = 'Dépôt'
+
+contact = 'Contact'
+form-name = 'Nom'
+form-email = 'E-mail'
+form-email-hint = 'Utilisé uniquement pour vous répondre.'
+form-subject = 'Objet'
+form-message = 'Message'
+form-send = 'Envoyer le message'
+form-required = 'obligatoire'
+form-optional = 'facultatif'
+form-honeypot = 'Ne remplissez pas ce champ :'
+
+[work]
+other = "Travaux"
+
+[about]
+other = "À propos"
+
+[tags]
+other = "Étiquettes"
+
+[main-nav]
+other = "Navigation principale"
+
+[language-switcher]
+other = "Langue"
+
+[practices]
+other = "Pratique"
+
+[practice-all]
+other = "Tous"
+
+[practice-professional]
+other = "Professionnel"
+
+[practice-collaboration]
+other = "Collaboration"
+
+[practice-project]
+other = "Projet"
+
+[source]
+other = "Source"
+
+[career]
+other = "Parcours"
+
+[what-i-do]
+other = "Ce que je fais"
+
+[tools]
+other = "Outils du métier"
+
+[education]
+other = "Formation"
+
+[languages]
+other = "Langues"
+
+[service]
+other = "Engagements dans le secteur"
+
+[theme]
+other = "Thème"
+
+[theme-system]
+other = "Système"
+
+[theme-light]
+other = "Clair"
+
+[theme-dark]
+other = "Sombre"
