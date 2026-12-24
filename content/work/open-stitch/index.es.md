@@ -15,10 +15,10 @@ tags = ["Wearables","Fashion","Performance","Installation","Live Stream","Collab
 practices = ['project']
 +++
 
-Open Stitch fue concebido y organizado junto con Jessie Cohan. Quince artistas pasaron siete días creando prendas vestibles en Location One bajo condiciones restringidas: trabajando solo con los materiales proporcionados, fuera de sus propios estudios y con limitaciones colaborativas que difuminaban deliberadamente la frontera entre arte y moda.
+Organizado con Jessie Cohan. Quince artistas pasaron siete días en Location One haciendo ropa, solo con los materiales que se les daban, fuera de sus estudios y trabajando juntos con reglas pensadas para mezclar arte y moda.
 
-La producción se transmitió en vivo durante los siete días. Las prendas terminadas y la documentación en video se instalaron después en la galería.
+El trabajo se transmitió en vivo los siete días. Después, las prendas terminadas y el video se instalaron en la galería.
 
-Participación también como artista con Wikiwikicorp, junto a Jean Barberis y Aya Kakeda.
+También participé como artista con Wikiwikicorp, con Jean Barberis y Aya Kakeda.
 
 Con Ayah Bdeir, Jessie Cohan, Barry Doss, Stefany Anne Golberg, George Hudacko, Selma Karaca, Ryan Kennedy, Miranti Kisdarjono, Katherine Moriwaki, David Quinn, Chris Sanders, Davina Semo y Wikiwikicorp.

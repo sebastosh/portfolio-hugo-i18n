@@ -10,5 +10,5 @@ tags = ['react','vite','JSX','HTML','CSS','CI/CD','netlify','SPA','front-end','P
 practices = ['project']
 +++
 
-A digital derivitive take on the work [MATTER RIDER](https://www.hmirra.net/information/pdfs/matter_rider.pdf) by conceptual artist [Helen Mirra](https://www.hmirra.net/biography/)
+A digital derivative of [MATTER RIDER](https://www.hmirra.net/information/pdfs/matter_rider.pdf) by conceptual artist [Helen Mirra](https://www.hmirra.net/biography/)
 

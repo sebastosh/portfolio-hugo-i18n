@@ -10,4 +10,4 @@ tags = ["Group Show"]
 practices = ['collaboration']
 +++
 
-Coparticipación en la exposición colectiva *Surfer Nazis Must Die*.
+Participación en la exposición colectiva *Surfer Nazis Must Die*.

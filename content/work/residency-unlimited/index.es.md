@@ -1,7 +1,7 @@
 +++
 title = 'Residency Unlimited'
-position = 'Director de operaciones / Cofundador'
-location = 'Nueva York, EE. UU. '
+position = 'Director de Operaciones / Cofundador'
+location = 'Nueva York, EE. UU.'
 image = 'residencyunlimited.jpg'
 datestart = 2009-06-01T00:00:00-06:00
 date = 2017-12-31T00:00:00-06:00
@@ -11,10 +11,8 @@ practices = ['professional']
 career = true
 +++
 
-Residency Unlimited (RU) es una organización artística sin fines de lucro que apoya el proceso creativo de artistas y curadores estadounidenses e internacionales en todas las etapas de su carrera a través de residencias únicas y personalizadas y programas públicos durante todo el año.
+Residency Unlimited (RU) es una organización de arte sin fines de lucro en Brooklyn. Ofrece residencias a la medida para artistas y curadores de Estados Unidos y de otros países, en cualquier etapa de su carrera, y programas públicos todo el año.
 
-- Apoyó a más de 450 artistas individuales y produjo más de 250 programas públicos.
-
-- Gestionó la contabilidad, la nómina, los proveedores, los procedimientos de auditoría, la solicitud de subvenciones y la presentación de informes para un programa de residencias artísticas sin fines de lucro con sede en Brooklyn.
-
-- Produjo programación anual en todos los distritos de la ciudad de Nueva York, gestionando 500 000 dólares en ingresos anuales.
+- Apoyo a más de 450 artistas y producción de más de 250 programas públicos.
+- Contabilidad, nómina, proveedores, auditorías, solicitudes de subvenciones e informes.
+- Producción de la programación anual en todos los distritos de Nueva York, con ingresos de 500,000 dólares al año.

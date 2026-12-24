@@ -1,7 +1,7 @@
 +++
 title = "When Everybody Agrees It Means Nobody Understood"
 position = "Performance e instalación colectiva, con Flux Factory"
-organization = "Queens International — Queens Museum of Art"
+organization = "Queens International, Queens Museum of Art"
 slug = "when-everybody-agrees-it-means-nobody-understood"
 location = "Nueva York, EE. UU."
 image = "queens-international-2002.jpg"
@@ -14,6 +14,6 @@ tags = ["Performance","Installation","Museum","Flux Factory"]
 practices = ['collaboration']
 +++
 
-Coparticipación en la pieza de instalación y performance de Flux Factory para la exposición *Queens International* del Queens Museum of Art.
+Participación en la pieza de instalación y performance de Flux Factory para la exposición *Queens International* del Queens Museum of Art.
 
-Durante casi tres meses el colectivo trabajó dentro de la galería con overoles naranjas, construyendo y manteniendo una estructura que crecía, se desarrollaba y luego se deshacía. Se actualizaba a diario y se documentaba sin pausa, hasta que la documentación superó a la estructura viva y fue lo único que quedó.
+Durante casi tres meses el colectivo trabajó dentro de la galería con overoles naranjas, construyendo y manteniendo una estructura que creció y luego se deshizo. Se modificaba y se documentaba todos los días, y al final lo único que quedó fue la documentación.

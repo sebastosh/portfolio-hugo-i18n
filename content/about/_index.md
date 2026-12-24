@@ -4,24 +4,8 @@ type = 'about'
 resume = 'Sebastien-Sanz-de-Santamaria-cv-en.pdf'
 image = "sebastien-portrait.jpg"
 imagecaption = "Photo by Kristofer Johnson, Lumen Festival 2011, Staten Island"
-description = 'Product manager, engineer, and cultural producer. Twenty-five years building the things that arts, education, and culture organizations run on — first the programs, then the software.'
-lead = 'I build digital products for organizations that make culture, and I have spent twenty-five years on both sides of that sentence.'
-
-[[stats]]
-value = '25'
-label = 'Years in arts, tech, and culture'
-
-[[stats]]
-value = '450+'
-label = 'Artists supported through residency programs'
-
-[[stats]]
-value = '300k'
-label = 'Applications a year on the Awards Portal I owned'
-
-[[stats]]
-value = '3'
-label = 'Working languages, across three continents'
+description = 'Product manager, designer, engineer, and cultural producer. Twenty-five years building for arts, education, and culture organizations, first through operations and programs, then software and technology.'
+lead = 'I build and manage digital products for cultural organizations.'
 
 [[practice]]
 name = 'Product'
@@ -99,12 +83,12 @@ years = '2009–2015'
 ref = 'work/residency-unlimited'
 +++
 
-I started in Montpellier, in art school. Before I finished the BFA I had a public art commission along the city tramway, a Grand Prix from the LVMH concours, and a habit of building the technical side of other people's projects — live scores, sound installations, the first websites.
+I went to art school in Montpellier. Before I finished my BFA I had a public art commission for the city's tramway, a Grand Prix from the LVMH competition, and a habit of handling the technical side of other people's projects: live scores, sound installations, early websites.
 
-New York took the next twenty years. I was technical director at [Flux Factory]({{< relref "work/flux-factory" >}}), then ran the international residency program at [Location One]({{< relref "work/location-one" >}}), then co-founded [Residency Unlimited]({{< relref "work/residency-unlimited" >}}) and directed operations there for eight years: 450 artists, 250 public programs, half a million in annual revenue, and every website along the way. Arts non-profits are where you learn that the system, the budget, and the person using it are the same problem.
+I spent the next twenty years in New York. I was technical director at [Flux Factory]({{< relref "work/flux-factory" >}}), ran the international residency program at [Location One]({{< relref "work/location-one" >}}), and co-founded [Residency Unlimited]({{< relref "work/residency-unlimited" >}}), where I directed operations for eight years. There we supported 450 artists and produced 250 public programs, with about $500,000 in annual revenue. I also did the websites at all three.
 
-In 2019 I made the engineering formal at Flatiron School. Then five years as Manager of Web & Information Services at the Alliance for Young Artists & Writers, product owner of the Scholastic Awards portal — 300,000 applications, 80,000 regional awards, and 3,000 national awards a year, plus the modernization of the system underneath it with a team of design and engineering vendors.
+In 2019 I completed the software engineering program at Flatiron School. I then spent five years as Manager of Web & Information Services at the Alliance for Young Artists & Writers. I was product owner of the Scholastic Awards portal, which handles 300,000 applications, 80,000 regional awards, and 3,000 national awards a year, and I led the modernization of the awards management system with a team of design and engineering vendors.
 
-I now work from Mexico City on product strategy and web development, mostly migrating small organizations off expensive hosted stacks onto static, CI/CD-driven, open-source ones. The last one cut licensing costs by ninety percent.
+I now work from Mexico City on product strategy and web development. Most of it is moving small organizations from expensive hosted platforms to open-source static sites with CI/CD. The most recent migration cut licensing costs by 90%.
 
-What has not changed across any of it: I like translating complexity into something a team can actually act on, and I like being useful to the mission, not just the ticket.
+I like turning complicated things into something a team can work with, and I care about the mission of the organizations I work for.

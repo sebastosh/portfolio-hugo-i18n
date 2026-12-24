@@ -10,11 +10,12 @@ practices = ['professional']
 career = true
 +++
 
-Location One was a non-profit arts space in SoHo, New York, running an international visiting artist studio program alongside exhibitions and public programming.
+Location One was a non-profit arts space in SoHo, New York. It ran an international studio program for visiting artists, exhibitions, and public programs.
 
-Residents were nominated by partner foundations and arts organizations sponsoring artists from their home countries, for residencies of five or ten months.
+Partner foundations and arts organizations nominated and sponsored artists from their home countries for residencies of five or ten months.
 
-- Joined as program assistant, installing exhibitions and managing art talks and musical performances, then promoted to Technical/Creative Coordinator (2004–2006), coordinating the 10-studio international residency and giving technical and software support to resident artists.
-- Maintained an international visiting artist studio program supporting 50+ individual artists from more than 15 countries.
-- Produced public programming and events, and installed exhibitions.
-- Transitioned the organization's primary website into a WordPress content management system.
+- Started as program assistant, installing exhibitions and managing art talks and concerts.
+- Promoted to Technical/Creative Coordinator (2004–2006), coordinating the 10-studio residency and helping resident artists with technical and software questions.
+- Maintained the studio program, with 50+ artists from more than 15 countries.
+- Produced public programs and events, and installed exhibitions.
+- Moved the organization's main website to WordPress.

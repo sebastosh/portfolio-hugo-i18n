@@ -10,11 +10,9 @@ practices = ['professional']
 career = true
 +++
 
-Product and web consulting for a small business, from requirements discovery through release.
+Product and web consulting for a small business, from requirements to release.
 
-Key responsibilities:
-
-- Manage product backlogs for client web projects, translating business requirements into prioritized user stories.
-- Migrate full-stack shared hosting to CI/CD-driven, open-source static site alternatives, cutting software licensing costs by 90%.
-- Deliver 10+ releases over six months through Agile sprint planning and execution.
-- Facilitate stakeholder discovery sessions to identify and sequence enhancement opportunities.
+- Managed product backlogs for client web projects and turned business requirements into prioritized user stories.
+- Moved full-stack shared hosting to open-source static sites with CI/CD, which cut software licensing costs by 90%.
+- Shipped 10+ releases in six months, working in Agile sprints.
+- Ran discovery sessions with stakeholders to find and prioritize improvements.

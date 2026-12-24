@@ -690,7 +690,7 @@ label.switcher-item:hover {
     width: 100%;
 }
 
-/* Intro: portrait beside the lead statement and stats */
+/* Intro: portrait beside the lead statement */
 .bio-card {
     display: grid;
     grid-template-columns: minmax(220px, 320px) 1fr;
@@ -713,42 +713,6 @@ label.switcher-item:hover {
     color: var(--color-fg);
     max-width: 34ch;
     text-wrap: balance;
-    margin: 0;
-}
-
-/* Stats — grid lines, no boxes */
-.bio-stats {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0;
-    width: 100%;
-    margin: 0;
-    border-top: 1px solid var(--color-border);
-}
-
-.bio-stat {
-    padding: var(--space-4) var(--space-4) var(--space-4) 0;
-    border-bottom: 1px solid var(--color-border);
-}
-
-.bio-stat:nth-child(even) {
-    border-inline-start: 1px solid var(--color-border);
-    padding-inline-start: var(--space-4);
-}
-
-.bio-stat-value {
-    font-size: var(--text-md);
-    font-weight: 700;
-    letter-spacing: -0.03em;
-    color: var(--color-fg);
-    margin: 0 0 var(--space-2);
-    font-variant-numeric: tabular-nums;
-}
-
-.bio-stat-label {
-    font-size: var(--text-xs);
-    line-height: 1.45;
-    color: var(--color-fg-subtle);
     margin: 0;
 }
 
@@ -1214,15 +1178,6 @@ html:active-view-transition-type(slide-from-left)::view-transition-new(.work):on
 
     .bio-portrait img {
         max-width: 168px;
-    }
-
-    .bio-stats {
-        grid-template-columns: 1fr;
-    }
-
-    .bio-stat:nth-child(even) {
-        border-inline-start: 0;
-        padding-inline-start: 0;
     }
 }
 
