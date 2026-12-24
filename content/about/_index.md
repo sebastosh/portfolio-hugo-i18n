@@ -4,8 +4,8 @@ type = 'about'
 resume = 'Sebastien-Sanz-de-Santamaria-cv-en.pdf'
 image = "sebastien-portrait.jpg"
 imagecaption = "Photo by Kristofer Johnson, Lumen Festival 2011, Staten Island"
-description = 'Product manager, engineer, and cultural producer. Twenty-five years building the things that arts, education, and culture organizations run on — first the programs, then the software.'
-lead = 'I build digital products for organizations that make culture, and I have spent twenty-five years on both sides of that sentence.'
+description = 'Product manager, designer, engineer, and cultural producer. Twenty-five years building for arts, education, and culture organizations, first through operations and programs, then software and technology.'
+lead = 'I build and manage digital products for cultural organizations.'
 
 [[stats]]
 value = '25'
@@ -59,6 +59,12 @@ institution = 'École Supérieure des Beaux-Arts de Montpellier'
 location = 'Montpellier, France'
 year = '2000'
 
+[[education]]
+credential = 'Preparatory in Applied Arts'
+institution = 'ESAG Penninghen'
+location = 'Paris, France'
+year = '1997'
+
 [[languages]]
 name = 'English'
 level = 'C1'
@@ -99,9 +105,9 @@ years = '2009–2015'
 ref = 'work/residency-unlimited'
 +++
 
-I started in Montpellier, in art school. Before I finished the BFA I had a public art commission along the city tramway, a Grand Prix from the LVMH concours, and a habit of building the technical side of other people's projects — live scores, sound installations, the first websites.
+My passion for art began in middle-school with an excelent arts teacher, Mr. C, who got me hooked on photography. Then meeting the artist/designer Martin Verdet in Paris opened my eyes to visual art and after high school I learned how to draw and paint at Peninghen. Followed by a move to Montpellier in the south of France, where I completed my BFA, produced a public art commission along the city's first tramway line and won a Grand Prix Laureate from the LVMH concours. These were times where I began to gravitate towards collaboration, working with like-minded people. I was more attracted to the processes and interactions of working together then a path of a sole-centric artist.These moments of collaboration resulted in live scores, sound installations, duo-paintings, and live performances.
 
-New York took the next twenty years. I was technical director at [Flux Factory]({{< relref "work/flux-factory" >}}), then ran the international residency program at [Location One]({{< relref "work/location-one" >}}), then co-founded [Residency Unlimited]({{< relref "work/residency-unlimited" >}}) and directed operations there for eight years: 450 artists, 250 public programs, half a million in annual revenue, and every website along the way. Arts non-profits are where you learn that the system, the budget, and the person using it are the same problem.
+New York City took the next two decades. I was technical director at [Flux Factory]({{< relref "work/flux-factory" >}}), then ran the international residency program at [Location One]({{< relref "work/location-one" >}}), then co-founded [Residency Unlimited]({{< relref "work/residency-unlimited" >}}) and directed operations there for eight years: 450 artists, 250 public programs, half a million in annual revenue, and every website along the way. Arts non-profits are where you learn that the system, the budget, and the person using it are the same problem.
 
 In 2019 I made the engineering formal at Flatiron School. Then five years as Manager of Web & Information Services at the Alliance for Young Artists & Writers, product owner of the Scholastic Awards portal — 300,000 applications, 80,000 regional awards, and 3,000 national awards a year, plus the modernization of the system underneath it with a team of design and engineering vendors.
 

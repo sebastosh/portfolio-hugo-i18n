@@ -57,7 +57,7 @@ disableHugoGeneratorInject = false
     [languages.en.pagination]
         path = 'page'
     [languages.en.params]
-        description = 'Product Manager / Owner / UX Designer, Web Developer, Cultural Producer'
+        description = 'Product Management | UX/UI Design | Web Development | Cultural Production'
         latest = 'Latest'
         more = 'More'
   [languages.es]
@@ -70,7 +70,7 @@ disableHugoGeneratorInject = false
     [languages.es.pagination]
         path = 'página'
     [languages.es.params]
-        description = 'Gerente / Dueño / Diseño de Producto, Desarrollador Web, Productor Cultural'
+        description = 'Gerencia de Productos | Diseño UX/UI | Desarrollo Web | Producción Cultural'
         latest = 'Utimas'
         more = 'Mas'
     [languages.es.permalinks]
