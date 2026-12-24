@@ -45,6 +45,10 @@ disableHugoGeneratorInject = false
         parent = "language"
         name = 'es'
         weight = 32
+    [[menus.main]]
+        parent = "language"
+        name = 'fr'
+        weight = 33
 
 [languages]
   [languages.en]
@@ -79,6 +83,23 @@ disableHugoGeneratorInject = false
       [languages.es.permalinks.section]
         contact = "/contacto/"
         thanks = "/gracias/"
+  [languages.fr]
+    locale = 'fr-FR'
+    label = 'Français'
+    direction = 'ltr'
+    timeZone = 'Europe/Paris'
+    title = 'Sebastien Sanz de Santamaria'
+    weight = 3
+    [languages.fr.pagination]
+        path = 'page'
+    [languages.fr.params]
+        description = 'Gestion de produit | Design UX/UI | Développement web | Production culturelle'
+        latest = 'Récents'
+        more = 'Plus'
+    [languages.fr.permalinks]
+        work = "/travaux/:slug"
+      [languages.fr.permalinks.section]
+        thanks = "/merci/"
 
 [taxonomies]
   tag = 'tags'

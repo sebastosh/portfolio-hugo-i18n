@@ -52,9 +52,9 @@
         {{ $dateMachine := .Date | time.Format $machine }}
         {{ if and .Params.datestart (ne (.Params.datestart.Format $display) (.Date.Format $display)) }}
           {{ $startMachine := .Params.datestart | time.Format $machine }}
-          <time datetime="{{ $startMachine }}">{{ .Params.datestart.Format $display }}</time>–<time datetime="{{ $dateMachine }}">{{ .Date.Format $display }}</time>
+          <time datetime="{{ $startMachine }}">{{ .Params.datestart | time.Format $display }}</time>–<time datetime="{{ $dateMachine }}">{{ .Date | time.Format $display }}</time>
         {{ else }}
-          <time datetime="{{ $dateMachine }}">{{ .Date.Format $display }}</time>
+          <time datetime="{{ $dateMachine }}">{{ .Date | time.Format $display }}</time>
         {{ end }}
       </p>
       {{ end }}
