@@ -1,6 +1,6 @@
 +++
 title = 'W.A.G.E.'
-position = 'Desarollador Web'
+position = 'Desarrollador Web'
 organization = 'W.A.G.E. Working Artists and the Greater Economy'
 location = 'Nueva York, EE. UU.'
 image = 'wageforwork.png'
@@ -12,6 +12,6 @@ practices = ['professional']
 career = true
 +++
 
-- Mantener aplicación web full-stack en React, KeystoneJS, MongoDB.
-- Administrar servicios de sistema y servidores de producción Linux. 
-- Proporcionarsoluciones para la migración de datos financieros.
+- Mantenimiento de una aplicación web full stack para el seguimiento de datos institucionales, en React, Node.js, KeystoneJS y MongoDB.
+- Administración de servicios del sistema en servidores Linux de producción.
+- Trabajo en la migración de datos financieros a una base de datos no relacional.

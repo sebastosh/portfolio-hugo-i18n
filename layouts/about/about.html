@@ -41,17 +41,6 @@
           </svg>
         </button>
       </a>
-
-      {{ with .Params.stats }}
-      <dl class="bio-stats">
-        {{ range . }}
-        <div class="bio-stat">
-          <dt class="bio-stat-value">{{ .value }}</dt>
-          <dd class="bio-stat-label">{{ .label }}</dd>
-        </div>
-        {{ end }}
-      </dl>
-      {{ end }}
     </div>
   </div>
 

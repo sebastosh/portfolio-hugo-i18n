@@ -1,7 +1,7 @@
 +++
 title = 'Synth Sessions'
 position = 'Desarrollador Web Full Stack'
-location = 'New York City, USA'
+location = 'Nueva York, EE. UU.'
 image = "synth-sessions.png"
 date = 2019-07-01T00:00:00-07:00
 repo = 'https://github.com/sebastosh/synth-session'
@@ -9,9 +9,9 @@ tags = ['ReactJS','ToneJS','NexusUI','Rails API','JWTAuth']
 practices = ['professional']
 +++
 
-Una aplicación web diseñada para improvisar con varios sintetizadores. Los usuarios pueden crear una sesión y añadir uno o más módulos de sintetizador (actualmente disponibles: Mono Synth, Duo Synth y FM). Pueden tocar cada sintetizador con las teclas en pantalla o con el teclado del ordenador.
+Una aplicación web para improvisar con varios sintetizadores. Los usuarios crean una sesión y añaden uno o más módulos (por ahora, Mono Synth, Duo Synth y FM Synth). Pueden tocar cada uno con las teclas en pantalla o con el teclado de la computadora.
 
-Tecnologías, paquetes y gemas clave:
+Tecnologías, paquetes y gems:
 
 Front End
 
@@ -23,14 +23,14 @@ Front End
 Back End
 
 - API de Rails 5
-- Autenticación mediante token JWT
+- Autenticación con token JWT
 - BCrypt
 - Base de datos Postgres
 - Serializador fast_jsonapi
 
 Funciones principales
 
-- Los usuarios no registrados pueden improvisar con sintetizadores, pero se les solicitará que se registren al guardar una sesión o los parámetros del sintetizador.
-- La página de visualización de la sesión muestra un menú para agregar de 1 a 3 módulos de sintetizador diferentes en cualquier momento.
-- Los nombres de las sesiones y los módulos se pueden editar en línea.
-- Los parámetros de los módulos (ganancia, envolventes, armónicos, etc.) se pueden guardar en el servidor backend y restaurar en futuras sesiones.
+- Los usuarios no registrados pueden improvisar con sintetizadores, pero tienen que registrarse para guardar una sesión o los parámetros del sintetizador.
+- La página de la sesión tiene un menú para agregar de 1 a 3 módulos distintos en cualquier momento.
+- Los nombres de las sesiones y los módulos se pueden editar ahí mismo.
+- Los parámetros de los módulos (ganancia, envolventes, armónicos, etc.) se pueden guardar en el backend y recuperar en otras sesiones.

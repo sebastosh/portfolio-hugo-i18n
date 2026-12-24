@@ -11,7 +11,7 @@ practices = ['professional']
 career = true
 +++
 
-Artes de México is a Mexico City publishing house. Its magazine, relaunched in 1988 by Alberto Ruy Sánchez, publishes bilingual Spanish–English issues, each devoted to a single theme from Mexico's art, craft, and cultural heritage.
+Artes de México is a Mexico City publishing house. Its magazine, relaunched in 1988 by Alberto Ruy Sánchez, publishes bilingual issues in Spanish and English, each on a single theme from Mexican art, craft, or cultural heritage.
 
 - Production, research, and design assistant for a bimonthly cultural magazine publication.
 - Supported documentation and field research photography.

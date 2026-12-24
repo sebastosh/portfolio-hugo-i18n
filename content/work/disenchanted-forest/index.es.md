@@ -13,4 +13,4 @@ practices = ['project']
 
 Una instalación en vitrina para *Disenchanted Forest*, exposición colectiva de verano en Flux Factory con Jason D. Brown, Paul Burn y Aya Kakeda.
 
-La exposición miraba con ironía la preservación de la naturaleza, tratándola como algo que conviene guardar en un frasco del museo de historia natural, y liberaba contenidos de museo en una galería abierta.
+La exposición era una mirada irónica a la preservación de la naturaleza, como algo que es mejor guardar en un frasco en el museo de historia natural. Las piezas, como de museo, andaban sueltas en una galería abierta.

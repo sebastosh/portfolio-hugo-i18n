@@ -10,4 +10,4 @@ practices = ['project']
 
 Presented with Panoplie in 2000.
 
-Panoplie was a Montpellier association behind panoplie.org, an online journal of contemporary creation that paired a web-creation research lab with multimedia workshops.
+Panoplie was an association in Montpellier that published panoplie.org, an online journal of contemporary art, and ran a web research lab and multimedia workshops.

@@ -11,4 +11,4 @@ tags = ['Translation','French','Immigration','Legal Services']
 practices = ['collaboration']
 +++
 
-French translator for UnLocal, a non-profit providing immigration legal services and community education to undocumented immigrant communities in New York City.
+French translator for UnLocal, a non-profit that provides immigration legal services and community education to undocumented immigrants in New York City.

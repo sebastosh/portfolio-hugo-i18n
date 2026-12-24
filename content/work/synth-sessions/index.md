@@ -11,7 +11,7 @@ practices = ['professional']
 
 ## Multi-synthesizer jamming sessions app
 
-A web app designed for multi-synthesizer jamming. Users can create a session and choose to add one or more synthesizer modules (current choices, a Mono Synth, Duo Synth, and FM synth) to their sessions. They can play each synth with the on-screen keys or with a computer keyboard.
+A web app for jamming with several synthesizers. Users create a session and add one or more synth modules (currently a Mono Synth, a Duo Synth, and an FM synth). They can play each one with the on-screen keys or with a computer keyboard.
 
 Key Technologies, Packages, and Gems:
 
@@ -32,7 +32,7 @@ Backend:
   
 Core Features:
 
-- Unregistered users can jam solo with synths but will be prompted to signup when saving a session or synth parameters.
+- Unregistered users can jam solo with synths but are asked to sign up when saving a session or synth parameters.
 - A session show page displays a menu to add 1 to 3 different synthesizer modules at any time.
-- Session and modules names can be edited inline.
-- Module parameters (Gain, Envelopes, Harmonics, etc..) can be each be saved to backend server and restored in future sessions.
+- Session and module names can be edited inline.
+- Module parameters (gain, envelopes, harmonics, etc.) can each be saved to the backend and restored in later sessions.

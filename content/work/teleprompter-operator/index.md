@@ -13,5 +13,5 @@ career = true
 On-site teleprompter operator for live broadcasts, corporate presentations, speeches, award ceremonies, and film production.
 
 - Worked with teleprompting providers including Wiley Teleprompting, Ansonia Prompting, Vice TV, and Google TV.
-- Served corporate events for Google Cloud, YouTube, and Lincoln Motors.
-- Produced events nationwide across California, Florida, New York, and Texas.
+- Worked corporate events for Google Cloud, YouTube, and Lincoln Motors.
+- Worked events in California, Florida, New York, and Texas.

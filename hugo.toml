@@ -71,8 +71,8 @@ disableHugoGeneratorInject = false
         path = 'página'
     [languages.es.params]
         description = 'Gerencia de Productos | Diseño UX/UI | Desarrollo Web | Producción Cultural'
-        latest = 'Utimas'
-        more = 'Mas'
+        latest = 'Últimas'
+        more = 'Más'
     [languages.es.permalinks]
         _work = "/obra/"
         work = "/obra/:slug"

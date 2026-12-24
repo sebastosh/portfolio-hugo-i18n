@@ -1,7 +1,7 @@
 +++
 title = 'Teleprompter App'
 position = 'Desarrollador Web Full Stack'
-location = 'New York City, USA'
+location = 'Nueva York, EE. UU.'
 image = 'teleprompter-app.png'
 date = 2019-03-01T00:00:00-07:00
 repo = 'https://github.com/sebastosh/teleprompter-app'
@@ -9,13 +9,13 @@ tags = ['JavaScript', 'QuillJS','Rails API']
 practices = ['professional']
 +++
 
-Una interfaz de teleprompter basada en web que permite al orador leer guiones en cámara o ante un público en vivo.
+Un teleprompter web para leer guiones a cámara o ante público en vivo.
 
-Utilizando Javascript para crear una aplicación interactiva de una sola página mediante la manipulación del DOM, incorporando la biblioteca QuillJS para invocar un editor de texto WYSIWYG con capacidad completa de CRUD. Se utiliza la API de Ruby on Rails como backend para guardar documentos.
+Es una aplicación de una sola página en JavaScript, con QuillJS como editor de texto y una API en Ruby on Rails para guardar los documentos.
 
 Desarrollado en [@flatiron-school](https://github.com/flatiron-school) con [@mmcgovern0](https://github.com/mmcgovern0) y [@jmhill91](https://github.com/jmhill91).
 
-## Tecnologías clave, paquetes y gemas
+## Tecnologías, paquetes y gems
 
 - Front End
 
@@ -24,13 +24,13 @@ Desarrollado en [@flatiron-school](https://github.com/flatiron-school) con [@mmc
   - HTML, CSS
 
 - Back End
-  
-  - Rails 5 API
-  - Postgres database
 
-## Características principales
+  - API de Rails 5
+  - Base de datos Postgres
 
-- El usuario puede acceder y realizar un CRUD completo en todos los scripts de la base de datos.
-- Un usuario puede crear un nuevo script.
-- Cada script se puede editar en un módulo de edición de texto WYSIWYG de QuillJS.
-- Cada script se puede cambiar al modo prompt. El desplazamiento actualmente está configurado a una velocidad fija y se activa presionando la tecla “Retorno” en el teclado de la computadora.
+## Funciones principales
+
+- Los usuarios pueden crear, leer, editar y borrar guiones.
+- Los guiones se editan en un editor WYSIWYG de QuillJS.
+- Cada guion se puede pasar a modo teleprompter.
+- El texto avanza a una velocidad fija y empieza con la tecla "Return".

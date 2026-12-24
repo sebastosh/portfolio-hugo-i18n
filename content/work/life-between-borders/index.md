@@ -14,8 +14,8 @@ tags = ["Writing","Publication","Residencies","Mobility"]
 practices = ['project']
 +++
 
-*Life Between Borders: The Nomadic Life of Curators and Artists*, edited by Steven Rand and Heather Felty and published by apexart in 2014, collects essays on mobility in contemporary art — on community, artistic presence, and the nomad's existence. ISBN 978-1-933347-65-3.
+*Life Between Borders: The Nomadic Life of Curators and Artists* is a book of essays about mobility in contemporary art, edited by Steven Rand and Heather Felty and published by apexart in 2014. ISBN 978-1-933347-65-3.
 
-My contribution is an essay on the heightened attention travel produces: arrivals and departures stay vivid in memory, while the details of an ordinary day at home disappear. The book credits me as Director of Residency Unlimited.
+My essay is about how travel makes you pay attention. Arrivals and departures stay in memory, and the details of an ordinary day at home don't. The book credits me as Director of Residency Unlimited.
 
 Other contributors include Melissa Chiu, Gitanjali Dang, Jimmie Durham, Mahita El Bacha Urieta, Mekbib Gemeda, Pascal Gielen, Lamia Joreige, Niels Van Tomme, and Yannis Ziogas.

@@ -11,4 +11,4 @@ practices = ['project']
 
 Presentado con Panoplie en 2001.
 
-Panoplie era una asociación de Montpellier responsable de panoplie.org, una revista en línea de creación contemporánea que combinaba un laboratorio de investigación en creación web con talleres multimedia.
+Panoplie era una asociación de Montpellier que publicaba panoplie.org, una revista en línea de arte contemporáneo, y tenía un laboratorio de investigación web y talleres multimedia.

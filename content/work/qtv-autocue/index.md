@@ -12,7 +12,7 @@ practices = ['professional']
 career = true
 +++
 
-QTV was one of the first teleprompting companies in the United States, licensing a paper-roll prompting patent in 1955; it now operates as Autocue/QTV.
+QTV was one of the first teleprompting companies in the United States, and licensed a paper-roll prompting patent in 1955. It now operates as Autocue/QTV.
 
 On-site teleprompter operator for live broadcasts, corporate presentations, political speeches, award ceremonies, and film production.
 

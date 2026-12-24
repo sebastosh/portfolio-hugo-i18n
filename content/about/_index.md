@@ -7,22 +7,6 @@ imagecaption = "Photo by Kristofer Johnson, Lumen Festival 2011, Staten Island"
 description = 'Product manager, designer, engineer, and cultural producer. Twenty-five years building for arts, education, and culture organizations, first through operations and programs, then software and technology.'
 lead = 'I build and manage digital products for cultural organizations.'
 
-[[stats]]
-value = '25'
-label = 'Years in arts, tech, and culture'
-
-[[stats]]
-value = '450+'
-label = 'Artists supported through residency programs'
-
-[[stats]]
-value = '300k'
-label = 'Applications a year on the Awards Portal I owned'
-
-[[stats]]
-value = '3'
-label = 'Working languages, across three continents'
-
 [[practice]]
 name = 'Product'
 items = ['Technical Product Owner', 'Product Management', 'Backlog Management', 'Agile Delivery', 'Stakeholder Discovery', 'Requirements & User Stories']
@@ -107,10 +91,10 @@ ref = 'work/residency-unlimited'
 
 My passion for art began in middle-school with an excelent arts teacher, Mr. C, who got me hooked on photography. Then meeting the artist/designer Martin Verdet in Paris opened my eyes to visual art and after high school I learned how to draw and paint at Peninghen. Followed by a move to Montpellier in the south of France, where I completed my BFA, produced a public art commission along the city's first tramway line and won a Grand Prix Laureate from the LVMH concours. These were times where I began to gravitate towards collaboration, working with like-minded people. I was more attracted to the processes and interactions of working together then a path of a sole-centric artist.These moments of collaboration resulted in live scores, sound installations, duo-paintings, and live performances.
 
-New York City took the next two decades. I was technical director at [Flux Factory]({{< relref "work/flux-factory" >}}), then ran the international residency program at [Location One]({{< relref "work/location-one" >}}), then co-founded [Residency Unlimited]({{< relref "work/residency-unlimited" >}}) and directed operations there for eight years: 450 artists, 250 public programs, half a million in annual revenue, and every website along the way. Arts non-profits are where you learn that the system, the budget, and the person using it are the same problem.
+I spent the next twenty years in New York. I was technical director at [Flux Factory]({{< relref "work/flux-factory" >}}), ran the international residency program at [Location One]({{< relref "work/location-one" >}}), and co-founded [Residency Unlimited]({{< relref "work/residency-unlimited" >}}), where I directed operations for eight years. There we supported 450 artists and produced 250 public programs, with about $500,000 in annual revenue. I also did the websites at all three.
 
-In 2019 I made the engineering formal at Flatiron School. Then five years as Manager of Web & Information Services at the Alliance for Young Artists & Writers, product owner of the Scholastic Awards portal — 300,000 applications, 80,000 regional awards, and 3,000 national awards a year, plus the modernization of the system underneath it with a team of design and engineering vendors.
+In 2019 I completed the software engineering program at Flatiron School. I then spent five years as Manager of Web & Information Services at the Alliance for Young Artists & Writers. I was product owner of the Scholastic Awards portal, which handles 300,000 applications, 80,000 regional awards, and 3,000 national awards a year, and I led the modernization of the awards management system with a team of design and engineering vendors.
 
-I now work from Mexico City on product strategy and web development, mostly migrating small organizations off expensive hosted stacks onto static, CI/CD-driven, open-source ones. The last one cut licensing costs by ninety percent.
+I now work from Mexico City on product strategy and web development. Most of it is moving small organizations from expensive hosted platforms to open-source static sites with CI/CD. The most recent migration cut licensing costs by 90%.
 
-What has not changed across any of it: I like translating complexity into something a team can actually act on, and I like being useful to the mission, not just the ticket.
+I like turning complicated things into something a team can work with, and I care about the mission of the organizations I work for.
